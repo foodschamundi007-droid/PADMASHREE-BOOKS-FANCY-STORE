@@ -18,7 +18,7 @@
   var HERO_SLIDES = [
     {
       id: 'bridal',
-      image: './images/hero-bridal.jpg',
+      image: './hero-bridal.jpg',
       objectPosition: 'object-[78%_20%]',
       label: { en: 'Bridal & Silk Bangles', kn: 'ವಧುವಿನ & ಮದುವೆ ಬಳೆಗಳು' },
       caption: {
@@ -28,7 +28,7 @@
     },
     {
       id: 'bangles',
-      image: './images/traditional-glass-bangles.jpg',
+      image: './traditional-glass-bangles.jpg',
       objectPosition: 'object-center',
       label: { en: 'Glass Bangles', kn: 'ಗಾಜಿನ ಬಳೆಗಳು' },
       caption: {
@@ -38,7 +38,7 @@
     },
     {
       id: 'books',
-      image: './images/books-stationery.jpg',
+      image: './books-stationery.jpg',
       objectPosition: 'object-center',
       label: { en: 'Books & Stationery', kn: 'ಪುಸ್ತಕ & ಸ್ಟೇಷನರಿ' },
       caption: {
@@ -48,7 +48,7 @@
     },
     {
       id: 'fancy',
-      image: './images/fancy-accessories.jpg',
+      image: './fancy-accessories.jpg',
       objectPosition: 'object-center',
       label: { en: 'Fancy & Beauty', kn: 'ಫ್ಯಾನ್ಸಿ & ಸೌಂದರ್ಯ' },
       caption: {
@@ -66,7 +66,7 @@
   var COLLECTIONS = {
     'traditional-bangles': {
       number: '01',
-      image: './images/traditional-glass-bangles.jpg',
+      image: './traditional-glass-bangles.jpg',
       objectPosition: 'object-center',
       contactTarget: 'general',
       en: {
@@ -100,7 +100,7 @@
     },
     'bridal-bangles': {
       number: '02',
-      image: './images/bridal-wedding-bangles.jpg',
+      image: './bridal-wedding-bangles.jpg',
       objectPosition: 'object-[center_20%]',
       contactTarget: 'wedding',
       en: {
