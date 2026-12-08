@@ -134,7 +134,7 @@
     },
     'fancy-accessories': {
       number: '03',
-      image: './images/fancy-accessories.jpg',
+      image: './fancy-accessories.jpg',
       objectPosition: 'object-center',
       contactTarget: 'general',
       en: {
@@ -166,7 +166,7 @@
     },
     'books-stationery': {
       number: '04',
-      image: './images/books-stationery.jpg',
+      image: './books-stationery.jpg',
       objectPosition: 'object-center',
       contactTarget: 'general',
       en: {
@@ -199,7 +199,7 @@
     },
     'beauty-fashion': {
       number: '05',
-      image: './images/beauty-essentials.jpg',
+      image: './beauty-essentials.jpg',
       objectPosition: 'object-center',
       contactTarget: 'general',
       en: {
@@ -235,7 +235,7 @@
     {
       id: 'gal-bridal-ceremony',
       category: 'bridal',
-      image: './images/bridal-wedding-bangles.jpg',
+      image: './bridal-wedding-bangles.jpg',
       contactTarget: 'wedding',
       en: {
         categoryLabel: 'Bridal & Wedding',
@@ -251,7 +251,7 @@
     {
       id: 'gal-traditional-bangles',
       category: 'bangles',
-      image: './images/traditional-glass-bangles.jpg',
+      image: './traditional-glass-bangles.jpg',
       contactTarget: 'general',
       en: {
         categoryLabel: 'Glass Bangles',
@@ -267,7 +267,7 @@
     {
       id: 'gal-hero-editorial',
       category: 'bridal',
-      image: './images/hero-bridal.jpg',
+      image: './hero-bridal.jpg',
       contactTarget: 'wedding',
       en: {
         categoryLabel: 'Bridal & Wedding',
@@ -283,7 +283,7 @@
     {
       id: 'gal-fancy-accessories',
       category: 'fancy',
-      image: './images/fancy-accessories.jpg',
+      image: './fancy-accessories.jpg',
       contactTarget: 'general',
       en: {
         categoryLabel: 'Fancy & Beauty',
@@ -299,7 +299,7 @@
     {
       id: 'gal-books-stationery',
       category: 'books',
-      image: './images/books-stationery.jpg',
+      image: './books-stationery.jpg',
       contactTarget: 'general',
       en: {
         categoryLabel: 'Books & Stationery',
@@ -315,7 +315,7 @@
     {
       id: 'gal-beauty-essentials',
       category: 'fancy',
-      image: './images/beauty-essentials.jpg',
+      image: './beauty-essentials.jpg',
       contactTarget: 'general',
       en: {
         categoryLabel: 'Fancy & Beauty',
